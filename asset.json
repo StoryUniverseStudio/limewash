@@ -4,14 +4,14 @@
   "name": "limewash",
   "title": "Limewash",
   "description": "Old limewash, or whitewash, for Blender and Cycles: brushed on, yellowed and flaking off wood, stone and plaster.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "type": "material",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/limewash",
   "tags": ["1800s", "board", "building", "lime", "paint", "plaster", "wall", "whitewash"],
   "thumbnail": "images/thumbnail.jpg",
   "blender": {"tested": "5.3"},
-  "dependencies": {"open": {"StoryUniverseStudio/stone-weathered": "1.0.1", "StoryUniverseStudio/wood-pine": "1.0.2"}},
+  "dependencies": {"open": {"StoryUniverseStudio/stone-weathered": "1.0.2", "StoryUniverseStudio/wood-pine": "1.0.3"}},
   "interface": {
     "offers": [
       {"name": "Limewash", "kind": "material", "file": "Limewash.blend", "attributes": ["cavity", "grime", "soot", "wear"]},

@@ -92,5 +92,6 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.0.2:** now lists Weathered stone 1.0.2 and Pine wood 1.0.3. The Blender files are the same
 - **1.0.1:** the script has moved to [Asset authoring](https://github.com/StoryUniverseStudio/asset-authoring). The materials are the same
 - **1.0.0:** first version
